@@ -31,8 +31,6 @@ Surprise us, inspire us, and most importantly—show the world what you are capa
 
 #### • Polished README: A clear explanation of the project, features, and setup.
 
-#### • Architecture Documentation: Briefly explain your data, domain, and presentation layers.
-
 #### • Clean Code: Adherence to naming conventions and modularity.
 
 
