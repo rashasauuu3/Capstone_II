@@ -16,7 +16,7 @@ We expect to see the full extent of your creativity and technical prowess. Your 
 
 #### • Creative Innovation: Push the boundaries of UI/UX. This is your canvas—show us your unique touch and your ability to solve real-world problems elegantly.
 
-### • Professional Workflow: From Git commit messages to structured documentation, show us that you are ready for the industry. 
+#### • Professional Workflow: From Git commit messages to structured documentation, show us that you are ready for the industry. 
 
 
 
