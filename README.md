@@ -8,7 +8,7 @@ This is your opportunity to harvest the fruits of everything you’ve mastered a
 
 ## 🎯 The Challenge: Showcase Your Mastery
 
-We expect to see the full extent of your creativity and technical prowess. Your project should be a reflection of the high standards we’ve set together. As your instructors, we are looking for:
+We expect to see the full extent of your creativity and technical prowess. Your project should be a reflection of the high standards we’ve set together. we are looking for:
 
 #### • Engineering Excellence: Don't just make it work; make it professional. Implement Clean Architecture and follow the solid principles we’ve practiced.
 
